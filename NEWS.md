@@ -1,4 +1,4 @@
-# rENM.analysis 0.2.0.9000
+# rENM.analysis 0.2.0
 * `find_trend_percentages()` also writes `<CODE>-<layer>-Regions.csv`: the
   area carrying data, the area-based positive share and the median value in
   each ninth of the extent, from northwest to southeast. The AI narrative
