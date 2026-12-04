@@ -1,6 +1,6 @@
 # rENM.analysis
 
-![rENM](https://img.shields.io/badge/rENM-framework-blue) ![module](https://img.shields.io/badge/module-analysis-informational)[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.20798280.svg)](https://doi.org/10.5281/zenodo.20798280)
+![rENM](https://img.shields.io/badge/rENM-framework-blue) ![module](https://img.shields.io/badge/module-analysis-informational)[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.20798279.svg)](https://doi.org/10.5281/zenodo.20798279)
 
 **Trend analysis and derived metrics for the rENM Framework**
 
@@ -38,7 +38,7 @@ This package depends on `rENM.core` for project-directory resolution and species
 
 ``` r
 # From GitHub
-remotes::install_github("rENM-Framework/rENM.analysis")
+remotes::install_github("rENM-Framework/rENM.analysis@v0.2.0")
 
 # From a local source directory
 remotes::install_local("rENM.analysis")
